@@ -1,0 +1,34 @@
+# Broken Continent
+
+![Broken Continent](pictures/title.jpg)
+
+A real-time strategy game about the last year of the Second World War in Europe, 1944 to 1945. Build a base, take the towns and lead the Allies, the Soviet Union or Germany. A hobby project in progress: this is a free test version.
+
+## Download
+
+**[Download the newest version for Windows](https://github.com/UncleEnv/broken-continent/releases/latest)** (1.7 GB)
+
+1. Download **Broken-Continent-Windows.zip** and unzip it into a new folder. The "Source code" files only hold this page, not the game.
+2. Double-click **Broken Continent.exe**. Nothing to install.
+3. If Windows warns about an unknown publisher, choose **More info**, then **Run anyway**.
+
+You need 64-bit Windows, a graphics card for games and about 2.5 GB of free space.
+
+## What is in it
+
+- **Three armies** with their own infantry squads, tanks, artillery, planes, defences and research.
+- **Five maps**, for up to 8 players: towns to capture, hills, hedges, forests and snow.
+- **Alone** against the computer, or **together** on the same network or over the internet. Everybody needs the same version.
+- No blood.
+
+![A base near a town](pictures/base.jpg)
+![Shermans and riflemen in Normandy](pictures/normandy.jpg)
+![Airfield](pictures/airfield.jpg)
+
+## Something wrong?
+
+Tell us under [Issues](https://github.com/UncleEnv/broken-continent/issues): which map, what happened, and the time on the clock in the game. The file `godot.log` in `%APPDATA%\Godot\app_userdata\Broken Continent\logs` helps. It can hold your player name and the names of folders on your computer, so look through it before you post it.
+
+## Rights
+
+Copyright © 2026 UncleEnv. All rights reserved. You may download and play this test version for free. You may not sell it, or change it and spread it again. Parts made by others, such as the Godot engine and the fonts, keep their own licences: see [LICENCES.txt](LICENCES.txt). Some of the pictures in the game were made with the help of AI.
