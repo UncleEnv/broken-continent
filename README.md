@@ -12,7 +12,7 @@ A real-time strategy game about the last year of the Second World War in Europe,
 2. Double-click **Broken Continent.exe**. Nothing to install.
 3. If Windows warns about an unknown publisher, choose **More info**, then **Run anyway**.
 
-You need 64-bit Windows, a graphics card for games and about 2.5 GB of free space.
+You need 64-bit Windows, a graphics card for games and about 4 GB of free space while unpacking (2.3 GB afterwards).
 
 ## What is in it
 
