@@ -6,13 +6,21 @@ A real-time strategy game about the last year of the Second World War in Europe,
 
 ## Download
 
-**[Download the newest version for Windows](https://github.com/UncleEnv/broken-continent/releases/latest)** (2.1 GB)
+**[Download the newest version for Windows or Mac](https://github.com/UncleEnv/broken-continent/releases/latest)** (2.1 GB)
+
+**Windows**
 
 1. Download **Broken-Continent-Windows.zip** and unzip it into a new folder. The "Source code" files only hold this page, not the game.
 2. Double-click **Broken Continent.exe**. Nothing to install.
 3. If Windows warns about an unknown publisher, choose **More info**, then **Run anyway**.
 
-You need 64-bit Windows, a graphics card for games and about 5 GB of free space while unpacking (2.3 GB afterwards).
+**Mac** (first test version; Apple processor and macOS 13 or later)
+
+1. Download **Broken-Continent-Mac.zip** and double-click it to unzip.
+2. Double-click **Broken Continent**. The Mac refuses, because it doesn't know the maker: choose **Done**.
+3. Open **System Settings > Privacy & Security**, scroll down and choose **Open Anyway**. This is needed once.
+
+On a PC you need 64-bit Windows, a graphics card for games and about 5 GB of free space while unpacking (2.3 GB afterwards).
 
 ## What is in it
 
