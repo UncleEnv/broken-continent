@@ -2,27 +2,28 @@
 
 ![Broken Continent](pictures/title.jpg)
 
-A real-time strategy game about the last year of the Second World War in Europe, 1944 to 1945. Build a base, take the towns and lead the Allies, the Soviet Union or Germany. A hobby project in progress: this is a free test version.
+A real-time strategy game about the last year of the Second World War in Europe, 1944 to 1945. Build a base, take the towns and lead the American, British, Canadian, Soviet or German army. A hobby project in progress: this is a free test version.
 
 ## Download
 
-**[Download the newest version for Windows](https://github.com/UncleEnv/broken-continent/releases/latest)** (1.7 GB)
+**[Download the newest version for Windows](https://github.com/UncleEnv/broken-continent/releases/latest)** (2.1 GB)
 
 1. Download **Broken-Continent-Windows.zip** and unzip it into a new folder. The "Source code" files only hold this page, not the game.
 2. Double-click **Broken Continent.exe**. Nothing to install.
 3. If Windows warns about an unknown publisher, choose **More info**, then **Run anyway**.
 
-You need 64-bit Windows, a graphics card for games and about 4 GB of free space while unpacking (2.3 GB afterwards).
+You need 64-bit Windows, a graphics card for games and about 5 GB of free space while unpacking (2.3 GB afterwards).
 
 ## What is in it
 
-- **Three armies** with their own infantry squads, tanks, artillery, planes, defences and research.
+- **Five armies** with their own infantry squads, tanks, artillery, planes, defences and research.
 - **Five maps**, for up to 8 players: towns to capture, hills, hedges, forests and snow.
 - **Alone** against the computer, or **together** on the same network or over the internet. Everybody needs the same version.
 - No blood.
 
 ![A base near a town](pictures/base.jpg)
-![Shermans and riflemen in Normandy](pictures/normandy.jpg)
+![A village in Normandy](pictures/normandy.jpg)
+![A farm between the hedges](pictures/farm.jpg)
 ![Airfield](pictures/airfield.jpg)
 
 ## Something wrong?
