@@ -25,7 +25,7 @@ On a PC you need 64-bit Windows, a graphics card for games and about 5 GB of fre
 ## What is in it
 
 - **Five armies** with their own infantry squads, tanks, artillery, planes, defences, research and a speciality each.
-- **Six maps**, for up to 8 players: towns to capture, hills, hedges, forests and snow. Marnach and Clervaux is a real valley in Luxembourg, as it was in December 1944.
+- **Five maps**, for up to 8 players: towns to capture, hills, hedges, forests and snow. Marnach and Clervaux is a real valley in Luxembourg, as it was in December 1944. The Reichswald lies on the Lower Rhine, between floods and forest, in February 1945.
 - **Alone** against the computer on five levels, or **together** on the same network or over the internet. Everybody needs the same version.
 - No blood.
 
@@ -42,4 +42,4 @@ Tell us under [Issues](https://github.com/UncleEnv/broken-continent/issues): the
 
 ## Rights
 
-Copyright © 2026 UncleEnv. All rights reserved. You may download and play this test version for free. You may not sell it, or change it and spread it again. Parts made by others, such as the Godot engine and the fonts, keep their own licences: see [LICENCES.txt](LICENCES.txt). Some of the pictures in the game were made with the help of AI.
+Copyright © 2026 UncleEnv. All rights reserved. You may download and play this test version for free. You may not sell it, or change it and spread it again. Parts made by others, such as the Godot engine and the fonts, keep their own licences: see [LICENCES.txt](LICENCES.txt). Some of the pictures in the game, and the voices of the soldiers, were made with the help of AI.

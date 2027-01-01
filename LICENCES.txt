@@ -4806,3 +4806,101 @@ Sound recordings:
 - Military Vehicle Humming.flac by qubodup | https://freesound.org/s/182793/
 - R04-28-Airplane Motor.wav by craigsmith | https://freesound.org/s/487154/
 - G02-14-Biplanes in Dogfight.wav by craigsmith | https://freesound.org/s/437738/
+- R12-27-Falling Bombs Whistle.wav by craigsmith | https://freesound.org/s/479924/
+- S09-15 Falling rock & dirt debris.wav by craigsmith | https://freesound.org/s/675728/
+- marching-concrete-loop.aif by stib | https://freesound.org/s/240732/
+- Bolt Action Rifle Reload by AugustSandberg | https://freesound.org/s/508747/
+- R03-39-Large Old Auto Starts and Leaves.wav by craigsmith | https://freesound.org/s/481679/
+- G14-16-Old Truck with Sputtering Idle.wav by craigsmith | https://freesound.org/s/438085/
+- Hammering_Wood.wav by CapsLok | https://freesound.org/s/204946/
+- R17-02-Old Office Machines.wav by craigsmith | https://freesound.org/s/482758/
+- Typewriter BELL.wav by mincedbeats | https://freesound.org/s/433596/
+- Eurasian Blackbird (*Turdus merula*), 88662 Überlingen, Germany, 2024-05-23, by Jeremy Barker (jeremybarker) | https://www.inaturalist.org/observations/217675823
+- Eurasian Blackbird (*Turdus merula*), 88271 Wilhelmsdorf-Zußdorf, Germany, 2025-06-06, by Jeremy Barker (jeremybarker) | https://www.inaturalist.org/observations/287550451
+- Eurasian Blackbird (*Turdus merula*), LU-LU, LU, 2026-05-17, by Paul Braun (paul_luap) | https://www.inaturalist.org/observations/362423672
+- Eurasian Blackbird (*Turdus merula*), Bretagne, FR, 2026-11-13, by Nicolas Schwab (nschwab) | https://www.inaturalist.org/observations/415368650
+- Common Buzzard (*Buteo buteo*), 78253 Eigeltingen, Deutschland, 2023-02-11, by Norrland (norrland) | https://www.inaturalist.org/observations/148525399
+- Common Buzzard (*Buteo buteo*), 35452 Heuchelheim, Deutschland, 2024-01-11, by T. Pedro Hafermann (mangoblatt) | https://www.inaturalist.org/observations/196354577
+- Carrion Crow (*Corvus corone*), 88085 Langenargen, Germany, 2022-01-25, by Jeremy Barker (jeremybarker) | https://www.inaturalist.org/observations/105565753
+- Carrion Crow (*Corvus corone*), Bonn, Deutschland, 2023-10-19, by ahabo | https://www.inaturalist.org/observations/188132675
+- Carrion Crow (*Corvus corone*), Hitchin SG5 3HR, UK, 2024-02-07, by bitsandbugs | https://www.inaturalist.org/observations/198637392
+- Cow moos by josephsardin | https://freesound.org/s/177253/
+- Cow - Moo (distant) - 96kHz.wav by JarredGibb | https://freesound.org/s/233145/
+- cows_mooing_mono_4824.wav by Mystikuum | https://freesound.org/s/401636/
+- Common Chaffinch (*Fringilla coelebs*), 1645 Luxemburg-Oberstadt Luxemburg, Luxembourg, 2024-06-24, by Paul Braun (paul_luap) | https://www.inaturalist.org/observations/224850809
+- Common Chaffinch (*Fringilla coelebs*), 9170 Sint-Gillis-Waas, Belgia, 2024-06-27, by Mirela (mirela88) | https://www.inaturalist.org/observations/225471619
+- Common Chaffinch (*Fringilla coelebs*), 69200 Vénissieux, France, 2026-10-27, by nattes | https://www.inaturalist.org/observations/411144558
+- Coal Tit (*Periparus ater*), 88630 Pfullendorf, Germany, 2021-02-16, by Jeremy Barker (jeremybarker) | https://www.inaturalist.org/observations/77635324
+- Common Crane (*Grus grus*), 2634 Luxembourg, 2024-10-26, by Paul Braun (paul_luap) | https://www.inaturalist.org/observations/249154946
+- Common Crane (*Grus grus*), 88097 Eriskirch, Germany, 2025-10-29, by Jeremy Barker (jeremybarker) | https://www.inaturalist.org/observations/323950377
+- tree_creak_06.wav by Department64 | https://freesound.org/s/95264/
+- Crested Tit (*Lophophanes cristatus*), Hessen, DE, 2025-02-23, by René Heinrich (aive94) | https://www.inaturalist.org/observations/262811261
+- Common Cuckoo (*Cuculus canorus*), 55286 Sulzheim, Germany, 2025-05-09, by Stephan Kleinfelder (stephankleinfelder) | https://www.inaturalist.org/observations/279762078
+- Common Cuckoo (*Cuculus canorus*), DE-BW, DE, 2025-06-09, by Norrland (norrland) | https://www.inaturalist.org/observations/288163009
+- cave 02 by rucisko | https://freesound.org/s/343741/
+- European Field Cricket (*Gryllus campestris*), 88682 Salem-Stefansfeld, Germany, 2024-05-13, by Jeremy Barker (jeremybarker) | https://www.inaturalist.org/observations/215861970
+- European Field Cricket (*Gryllus campestris*), Luxemburg, LU, 2026-05-18, by Jan Herr (janherr) | https://www.inaturalist.org/observations/362744635
+- Fieldfare (*Turdus pilaris*), Melby, Danmark, 2026-01-03, by Morten Rosenvold Villadsen (morten66) | https://www.inaturalist.org/observations/333343082
+- Fire_Wood_Crackle_Dry.WAV by 29chaza | https://freesound.org/s/418274/
+- Bonfire CU with hiss.aif by surrey_film | https://freesound.org/s/86342/
+- Scary old rusty gate squeaking by ihitokage | https://freesound.org/s/394673/
+- squeaky door hinge open and close by bowlingballout | https://freesound.org/s/398919/
+- cemeterygate16.aif by celadon_noise | https://freesound.org/s/399449/
+- cemeterygate3.aif by celadon_noise | https://freesound.org/s/399453/
+- Goldcrest (*Regulus regulus*), Lower Saxony, Germany, 2024-11-10, by Ellyne Geurts (ellyne) | https://www.inaturalist.org/observations/251377857
+- Goldcrest (*Regulus regulus*), 51465 Bergisch Gladbach-Häuser-Dombach, Deutschland, 2025-11-08, by ahabo | https://www.inaturalist.org/observations/325461910
+- wind in bushes edited.wav by mricken1 | https://freesound.org/s/380941/
+- Great Tit (*Parus major*), LU-LU, LU, 2025-10-03, by Paul Braun (paul_luap) | https://www.inaturalist.org/observations/320416889
+- Great Tit (*Parus major*), LU-LU, LU, 2025-10-21, by Paul Braun (paul_luap) | https://www.inaturalist.org/observations/322267827
+- Great Tit (*Parus major*), 9070 Destelbergen, Belgia, 2025-12-09, by Mirela (mirela88) | https://www.inaturalist.org/observations/330108810
+- Eurasian Jackdaw (*Coloeus monedula*), 1362 Bouneweg-Süd Luxembourg, 2024-10-18, by Paul Braun (paul_luap) | https://www.inaturalist.org/observations/247868449
+- Eurasian Jackdaw (*Coloeus monedula*), 37 Göttingen-Innenstadt, Germany, 2024-11-09, by Ellyne Geurts (ellyne) | https://www.inaturalist.org/observations/251055089
+- Eurasian Jay (*Garrulus glandarius*), LU-LU, LU, 2025-10-11, by Paul Braun (paul_luap) | https://www.inaturalist.org/observations/320111897
+- Eurasian Jay (*Garrulus glandarius*), Assen, Netherlands, 2026-08-09, by ArthurVZ (arthurvz) | https://www.inaturalist.org/observations/389663164
+- outdoors3 by manthadavies | https://freesound.org/s/188501/
+- Wind blowing through leaves by chrillz3r | https://freesound.org/s/336652/
+- RustlingLeaves01.wav by nickyg11p | https://freesound.org/s/390849/
+- Autumn leaves falling on forest floor, fly nearby by Mjeno | https://freesound.org/s/405139/
+- Autumn leaves falling on forest floor, moderate wind (loopable) by Mjeno | https://freesound.org/s/405140/
+- Long-tailed Tit (*Aegithalos caudatus*), England, GB, 2026-09-27, by Chris Ablett (zoochris) | https://www.inaturalist.org/observations/403950297
+- Long-tailed Tit (*Aegithalos caudatus*), England, GB, 2026-10-03, by empressmoth | https://www.inaturalist.org/observations/405431345
+- Eurasian Nuthatch (*Sitta europaea*), Bayern, DE, 2026-12-24, by Jeremy Barker (jeremybarker) | https://www.inaturalist.org/observations/421619529
+- Mistle Thrush (*Turdus viscivorus*), 88097 Eriskirch, Germany, 2022-03-02, by Jeremy Barker (jeremybarker) | https://www.inaturalist.org/observations/107767588
+- Mistle Thrush (*Turdus viscivorus*), 69253 Heiligkreuzsteinach, Deutschland, 2023-03-18, by Norrland (norrland) | https://www.inaturalist.org/observations/151525429
+- Redwing (*Turdus iliacus*), Newton Abbot TQ12, UK, 2025-01-10, by Mathew Robinson (twig777) | https://www.inaturalist.org/observations/258064283
+- Redwing (*Turdus iliacus*), Melby, Danmark, 2026-01-03, by Morten Rosenvold Villadsen (morten66) | https://www.inaturalist.org/observations/333338235
+- European Robin (*Erithacus rubecula*), LU-LU, LU, 2025-10-19, by Paul Braun (paul_luap) | https://www.inaturalist.org/observations/321787721
+- European Robin (*Erithacus rubecula*), LU-LU, LU, 2025-11-09, by Paul Braun (paul_luap) | https://www.inaturalist.org/observations/325703993
+- European Robin (*Erithacus rubecula*), Vlaanderen, BE, 2026-10-14, by Mirela (mirela88) | https://www.inaturalist.org/observations/408213200
+- Rook (*Corvus frugilegus*), Drenthe, NL, 2026-10-14, by ArthurVZ (arthurvz) | https://www.inaturalist.org/observations/408312179
+- Rooster Crowing_27112016 [Processed] by cabled_mess | https://freesound.org/s/391313/
+- Cockcrow - Hahnenschrei - Animal - Tiere by IchBinChrist | https://freesound.org/s/429706/
+- Eurasian Skylark (*Alauda arvensis*), 72519 Veringenstadt, Germany, 2025-06-10, by Jeremy Barker (jeremybarker) | https://www.inaturalist.org/observations/288437146
+- House Sparrow (*Passer domesticus*), LU-LU, LU, 2025-05-10, by Paul Braun (paul_luap) | https://www.inaturalist.org/observations/279971701
+- House Sparrow (*Passer domesticus*), 9620 Zottegem, Belgia, 2026-06-27, by Mirela (mirela88) | https://www.inaturalist.org/observations/375915738
+- European Starling (*Sturnus vulgaris*), Cheltenham GL53 0FP, UK, 2025-11-12, by Sara Scorey (sabear) | https://www.inaturalist.org/observations/326199787
+- European Starling (*Sturnus vulgaris*), England, GB, 2026-09-21, by Chris Ablett (zoochris) | https://www.inaturalist.org/observations/402150421
+- Barn Swallow (*Hirundo rustica*), 07751 Jena-Kunitz, Deutschland, 2025-06-02, by ahabo | https://www.inaturalist.org/observations/286203044
+- Tundra Bean Goose (*Anser serrirostris*), Kaaks, Deutschland, 2024-10-29, named by the observer, not yet confirmed by others, by hhkaaks | https://www.inaturalist.org/observations/252132323
+- Tundra Bean Goose (*Anser serrirostris*), 7707 Balkbrug, Nederland, 2024-11-22, named by the observer, not yet confirmed by others, by Gerard van der elst (gerard29042) | https://www.inaturalist.org/observations/252577466
+- European Turtle-Dove (*Streptopelia turtur*), HR-IS, HR, 2024-07-10, by ahabo | https://www.inaturalist.org/observations/228402736
+- Tony Neuman park streaming close by voho | https://freesound.org/s/320482/
+- Tiny trickling forest creek (loopable) by Mjeno | https://freesound.org/s/405138/
+- RIVER by SamuelGremaud | https://freesound.org/s/411844/
+- Soft Wind Blowing.wav by Aeonemi | https://freesound.org/s/337692/
+- Great Spotted Woodpecker (*Dendrocopos major*), 35 Fronhausen, Deutschland, 2024-01-24, by T. Pedro Hafermann (mangoblatt) | https://www.inaturalist.org/observations/197459171
+- Great Spotted Woodpecker (*Dendrocopos major*), DE-RP, DE, 2024-03-17, by Norrland (norrland) | https://www.inaturalist.org/observations/202866088
+- Common Wood-Pigeon (*Columba palumbus*), Bouneweg-Süd Lëtzebuerg, Luxembourg, 2024-07-27, by Paul Braun (paul_luap) | https://www.inaturalist.org/observations/240547230
+- Common Wood-Pigeon (*Columba palumbus*), 50240 Saint-Laurent-de-Terregatte, France, 2022-07-19, by Marc Dubois (rouk1_mal1) | https://www.inaturalist.org/observations/126915455
+- Eurasian Wren (*Nannus troglodytes*), LU-LU, LU, 2026-10-18, by Paul Braun (paul_luap) | https://www.inaturalist.org/observations/409253300
+- Yellowhammer (*Emberiza citrinella*), Luxemburg, LU, 2026-07-04, by Andreas Neumann (andreas_n) | https://www.inaturalist.org/observations/377994715
+- Yellowhammer (*Emberiza citrinella*), 29640 Schneverdingen, Germany, 2021-06-23, by relet (llreletll) | https://www.inaturalist.org/observations/84178117
+
+================================================================================
+
+VOICES AND MUSIC MADE BY SOFTWARE
+
+No recordings, and not the voice of any real person. The programs are not in the game, only the sound they made.
+- English voices: Kokoro-82M, Apache License 2.0, https://huggingface.co/hexgrad/Kokoro-82M
+- Russian and German voices: Chatterbox Multilingual by Resemble AI, MIT, https://huggingface.co/ResembleAI/chatterbox
+- Music at the end of a battle: ACE-Step 1.5, MIT
