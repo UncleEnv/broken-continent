@@ -10,12 +10,13 @@ A real-time strategy game about the last year of the Second World War in Europe,
 
 Every new version comes out there, with the steps to install it. This page keeps the [release notes](https://github.com/UncleEnv/broken-continent/releases) and your [feedback](https://github.com/UncleEnv/broken-continent/issues). The "Source code" files here only hold this page, not the game.
 
-On a PC you need 64-bit Windows, a graphics card for games and about 5 GB of free space while installing (2.2 GB afterwards). The normal graphics level, Good, fits a graphics card with 8 GB of memory. Best and Ultra need 12 GB or more.
+On a PC you need 64-bit Windows, a graphics card for games and about 5 GB of free space while installing (2.2 GB afterwards). The normal graphics level, Good, is meant for a graphics card with 6 to 8 GB of memory. Choose Best from 10 GB, and Fast below 6 GB.
 
 ## What is in it
 
 - **Five armies** with their own infantry squads, tanks, artillery, planes, defences, research and a speciality each.
-- **Five maps**, for up to 8 players: towns to capture, hills, hedges, forests and snow. Marnach and Clervaux is a real valley in Luxembourg, as it was in December 1944. The Reichswald lies on the Lower Rhine, between floods and forest, in February 1945.
+- **Six maps**, for up to 8 players: towns to capture, hills, hedges, forests and snow. Marnach and Clervaux is a real valley in Luxembourg, as it was in December 1944. The Reichswald lies on the Lower Rhine, between floods and forest, in February 1945. Overloon is a village in the Netherlands in October 1944, with pine woods and heath, and the largest map.
+- **The first mission of a campaign**, as a trial: Omaha Beach, 6 June 1944.
 - **Alone** against the computer on five levels, or **together** on the same network or over the internet. Everybody needs the same version.
 - No blood.
 
